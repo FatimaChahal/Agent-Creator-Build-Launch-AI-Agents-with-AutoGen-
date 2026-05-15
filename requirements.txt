@@ -1,0 +1,7 @@
+# Agent Creator — Dependencies
+# Python 3.10+
+
+pyautogen>=0.2.30
+openai>=1.30.0
+gradio>=4.36.0
+python-dotenv>=1.0.0
